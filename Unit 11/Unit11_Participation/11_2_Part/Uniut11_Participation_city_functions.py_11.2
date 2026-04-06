@@ -1,0 +1,20 @@
+"""
+Program Name: city_functions.py
+Author: Zachary Ostheimer
+Purpose: Return a city and country with optional population.
+Starter Code: None
+Date: 04/05/2026
+
+"""
+
+def city_country(city, country, population=None):
+    city_name = city.title()
+    country_name = country.title()
+    # Make the names look correct
+
+    if population is None:
+        return city_name + ", " + country_name
+    # If no population was given return city and country only
+
+    return city_name + ", " + country_name + " - population " + str(population)
+     # Otherwise include the population
