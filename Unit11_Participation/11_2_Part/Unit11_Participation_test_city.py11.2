@@ -1,0 +1,27 @@
+"""
+Program Name: test_cities.py
+Author: Zachary Ostheimer
+Purpose: Test the city_country function for 11.2.
+Starter Code: Same code as  11_1
+Date: 04/05/2026
+
+"""
+
+from city_functions import city_country
+
+
+def test_city_country():
+    
+    result = city_country("santiago", "chile")
+    # Test with only city and country
+    
+    assert result == "Santiago, Chile"
+    # Check if the result is correct
+
+def test_city_country_population():
+    
+    result = city_country("santiago", "chile", population=5000000)
+    # Test with city, country, and population
+    
+    assert result == "Santiago, Chile - population 5000000"
+    # Check if the result is correct
